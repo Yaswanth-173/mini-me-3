@@ -1,0 +1,40 @@
+body {
+    background-color: #e0e0e2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main heading styles */
+h1 {
+    color: #721817;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Subheading styles */
+h2 {
+    color: #721817;
+}
+
+/* Center text class */
+.center-text {
+    text-align: center;
+}
+
+/* Logo styling */
+#logo {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+}
+
+/* Links */
+a {
+    color: #2b4162;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
